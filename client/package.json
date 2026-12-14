@@ -1,0 +1,25 @@
+{
+  "name": "pacta-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TypeScript client, testnet deploy, demo and dashboard for the Pacta escrow contract",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "deploy": "npm run build && node dist/scripts/deploy.js",
+    "demo": "npm run build && node dist/scripts/demo.js",
+    "dashboard": "npm run build && node dist/scripts/dashboard.js",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.0"
+  }
+}
