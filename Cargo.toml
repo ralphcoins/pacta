@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["contracts/pacta"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+overflow-checks = true
+codegen-units = 1
+strip = "symbols"
