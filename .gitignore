@@ -1,0 +1,23 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Soroban test snapshots written by cargo test
+contracts/pacta/test_snapshots/
+
+# Node
+node_modules/
+dist/
+.env
+.env.*
+
+# Local testnet keys
+keys/
+
+# Built wasm, except the one artifact we choose to commit
+*.wasm
+!contracts/pacta/pacta.wasm
+!artifacts/pacta.wasm
+
+# OS noise
+.DS_Store
